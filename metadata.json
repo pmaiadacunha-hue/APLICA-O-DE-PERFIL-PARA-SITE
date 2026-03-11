@@ -1,0 +1,5 @@
+{
+  "name": "Configurador de Perfis",
+  "description": "Definidor de perfil para orçamento com envio por e-mail.",
+  "requestFramePermissions": []
+}
